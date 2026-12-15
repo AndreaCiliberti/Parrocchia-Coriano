@@ -65,8 +65,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           {/* Right Column: Hero Illustration */}
           <div className="flex justify-center lg:justify-end">
             <img
-              src="/images/depositphotos_426954492-stock-illustration-small-church-belfry-bell-cross.webp"
-              alt="Parrocchia Coriano"
+              src="/images/chiesa-coriano-aerea.webp"
+              alt="Veduta aerea della chiesa di Santa Maria Assunta a Coriano tra le colline"
               className="max-w-full sm:max-w-md lg:max-w-lg h-auto object-contain drop-shadow-sm"
             />
           </div>
