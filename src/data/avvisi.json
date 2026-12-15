@@ -1,6 +1,14 @@
 {
   "avvisi": [
     {
+      "id": "bdsfqk1qqw",
+      "titolo": "Benedizione Bambinelli",
+      "descrizioneBreve": "Benedizione Bambinelli Domenica 20 Dicembre",
+      "testo": "<p>Domenica 20 dicembre, al termine della Messa delle 11,15 ci sarà la benedizione dei bambinelli che metteremo nei nostri presepi.</p>",
+      "immagine": "/images/avvisi/benedizione-bambinelli-bdsfqk1qqw-bq5e.jpg",
+      "bozza": false
+    },
+    {
       "id": "tebb60kkm5",
       "titolo": "Orari messe zona pastorale",
       "descrizioneBreve": "Orari messe della zona pastorale",
@@ -14,7 +22,7 @@
       "descrizioneBreve": "Due firme che non costano nulla, ma cambiano tante cose",
       "testo": "<p>Dona il tuo 8×1000 alla Chiesa Cattolica e il 5×1000 all’ANSPI di Coriano.</p>",
       "immagine": "/images/WhatsApp-Image-2026-04-28-at-13.06.51.jpeg",
-      "bozza": false
+      "bozza": true
     },
     {
       "id": "confessioni",
